@@ -1,0 +1,381 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --primary-color: #054c73;
+  --second-color: #333333;
+}
+* {
+  margin: 0px;
+}
+body {
+  font-family: Montserrat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.head {
+  font-size: 34px;
+  font-weight: bold;
+  align-items: center;
+  width: 1440px;
+  height: 122px;
+  display: flex;
+  justify-content: space-between;
+}
+.head h2 {
+  margin-left: 100px;
+  color: var(--primary-color);
+}
+.headerList {
+  color: var(--second-color);
+  margin-right: 100px;
+  font-size: 14px;
+  gap: 50px;
+  display: flex;
+  list-style: none;
+}
+.banner {
+  overflow: hidden;
+  width: 1440px;
+  height: 749px;
+  position: relative;
+}
+.banner img {
+  width: 100%;
+}
+
+.insideBanner {
+  border-radius: 10px;
+  background-color: #dfe9f4;
+  width: 643px;
+  height: 443px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 58px;
+  padding: 40px;
+  box-sizing: border-box;
+}
+.insideBanner h1 {
+  color: var(--primary-color);
+  font-size: 52px;
+}
+.bannerTitle {
+  margin-bottom: 25px;
+}
+.insideBanner h4 {
+  color: var(--second-color);
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+.insideBanner p {
+  color: var(--second-color);
+
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+.insideBanner button {
+  width: 229px;
+  height: 70px;
+  background-color: var(--primary-color);
+  border-radius: 40px;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+.bannerCard {
+  justify-content: space-between;
+  padding-right: 131px;
+  padding-left: 131px;
+  box-sizing: border-box;
+  width: 1440px;
+  height: 150px;
+  display: flex;
+  background-color: #f2f5ff;
+  align-items: center;
+}
+.bCard {
+  width: 330px;
+  height: 56px;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.bText h2 {
+  font-size: 24px;
+}
+
+.collText {
+  text-align: center;
+  margin: 40px;
+}
+.collText h1 {
+  margin-bottom: 15px;
+  font-size: 32px;
+  color: #333333;
+  font-weight: bold;
+}
+.collText p {
+  font-size: 20px;
+  font-weight: 400;
+}
+.collMain {
+  display: flex;
+  width: 1145px;
+  height: 472px;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+.coll1 {
+  margin-top: 38px;
+  border-top-left-radius: 20%;
+  width: 355px;
+  height: 434px;
+  overflow: hidden;
+}
+.coll2 {
+  width: 355px;
+  height: 434px;
+  overflow: hidden;
+}
+.coll3 {
+  margin-top: 38px;
+  overflow: hidden;
+  width: 355px;
+  height: 434px;
+  border-bottom-right-radius: 20%;
+}
+.collMain img {
+  width: 100%;
+  height: 100%;
+}
+.main {
+  position: relative;
+  display: flex;
+  width: 1440px;
+  height: 874px;
+  background-color: #f2f5ff;
+  justify-content: space-between;
+}
+.mainText {
+  width: 514px;
+  height: 280px;
+  position: absolute;
+  top: 50%;
+  left: 120px;
+  transform: translateY(-50%);
+  box-sizing: border-box;
+}
+.mainText h1 {
+  color: var(--second-color);
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+.mainText p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.mainText button {
+  width: 229px;
+  height: 70px;
+  background-color: var(--primary-color);
+  border-radius: 40px;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+.circ {
+  width: 372px;
+  height: 372px;
+  border-radius: 50%;
+  background-color: #09513b;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+  margin-right: 60px;
+}
+.mainImage {
+  display: flex;
+  position: absolute;
+  background-color: aqua;
+  width: 500px;
+  height: 754px;
+  border-top-left-radius: 10%;
+  border-bottom-right-radius: 10%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  right: 0;
+  margin-right: 120px;
+  overflow: hidden;
+}
+.broMain {
+  gap: 20px;
+  display: flex;
+  width: 1173px;
+  justify-content: center;
+}
+.bro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bro p {
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: 600;
+}
+.bro img {
+  width: 381px;
+  height: 480px;
+  border-radius: 10px;
+}
+hr {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  width: 1440px;
+  border: 1px solid #d7d6d6;
+}
+
+.howMain {
+  width: 1173px;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+}
+.how {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 380px;
+  text-align: center;
+}
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 35px;
+}
+.image-wrapper img {
+  height: 445px;
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  overflow: hidden;
+}
+.badge {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  width: 50px;
+  height: 50px;
+  background-color: #111111;
+  border: 10px solid #ffffff;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.how h3 {
+  font-size: 24px;
+  margin-top: 20px;
+}
+.how p {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 300;
+  margin-bottom: 100px;
+}
+.Join {
+  width: 1440px;
+  height: 363px;
+  background-color: #f2f5ff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.joinText {
+  margin-top: 50px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.joinText h1 {
+  margin-bottom: 17px;
+  font-size: 32px;
+}
+.joinText p {
+  line-height: 1.7;
+  font-size: 20px;
+  font-weight: 300;
+}
+.collText p {
+  font-weight: 300;
+}
+.mail input {
+  box-sizing: border-box;
+  height: 70px;
+  width: 333px;
+  margin-right: 0px;
+}
+.mail button {
+  background-color: var(--primary-color);
+  color: white;
+  width: 153px;
+  height: 70px;
+  box-sizing: border-box;
+  margin-left: 0px;
+}
+.mail {
+  display: flex;
+}
+.foot {
+  display: flex;
+  align-items: center;
+  width: 1440px;
+  height: 386px;
+  background-color: #03344f;
+  box-sizing: border-box;
+  padding-left: 85px;
+}
+.contact {
+  color: white;
+}
+.contact p {
+  width: 400px;
+  line-height: 1.6;
+  font-size: 16px;
+  font-weight: 200;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+.contact h1 {
+  font-size: 24px;
+}
+.shopImage img {
+  width: 175px;
+  height: 185px;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+
+.shop {
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.shop h1 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+.mail input{
+  box-sizing: border-box;
+  padding-left: 30px;
+}
